@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare+ | Doctors</title>
+    <meta name="description" content="HealthCare+ is a modern doctor appointment portal that allows patients to search doctors, book appointments online, explore healthcare services, and connect with experienced medical professionals.">
+    <meta name="keywords" content="Doctor Appointment, HealthCare+, Hospital, Medical, Online Appointment, Doctors, Healthcare, Patient Portal">
+    <meta name="author" content="Danush Kumar">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>HealthCare<span>+</span></h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html" class="active">Doctors</a></li>
+                <li><a href="appointment.html">Appointment</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find the Right Doctor</h1>
+            <p>
+                Search experienced doctors by name or specialization
+                and book your appointment quickly.
+            </p>
+        </div>
+        <div class="hero-image">
+            <img src="./images/Squad.png"
+                alt="Doctors Banner">
+        </div>
+    </section>
+    <section class="doctor-search">
+        <h2 class="section-title">
+            Search Doctors
+        </h2>
+        <p class="section-description">
+            Search doctors by name or filter by specialization.
+        </p>
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchDoctor"
+                placeholder="Search doctor by name...">
+            <select id="specializationFilter">
+                <option value="All">
+                    All Specializations
+                </option>
+                <option value="Cardiologist">
+                    Cardiologist
+                </option>
+                <option value="Dentist">
+                    Dentist
+                </option>
+                <option value="Orthopedic">
+                    Orthopedic
+                </option>
+                <option value="Neurologist">
+                    Neurologist
+                </option>
+                <option value="Pediatrician">
+                    Pediatrician
+                </option>
+            </select>
+        </div>
+    </section>
+    <section class="featured-doctors">
+        <h2 class="section-title">
+            Our Doctors
+        </h2>
+        <p class="section-description">
+            Experienced specialists dedicated to your health.
+        </p>
+        <div class="doctor-container" id="doctorContainer">
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>HealthCare+</h2>
+                <p>
+                    Professional healthcare services
+                    with experienced specialists.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="appointment.html">Appointment</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 7708533200
+                </p>
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    info@healthcareplus.com
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+    <script src="doctors.js"></script>
+</body>
+</html>

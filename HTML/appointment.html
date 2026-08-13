@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>HealthCare+ | Appointment</title>
+    <meta name="description" content="HealthCare+ is a modern doctor appointment portal that allows patients to search doctors, book appointments online, explore healthcare services, and connect with experienced medical professionals.">
+    <meta name="keywords" content="Doctor Appointment, HealthCare+, Hospital, Medical, Online Appointment, Doctors, Healthcare, Patient Portal">
+    <meta name="author" content="Danush Kumar">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>HealthCare<span>+</span></h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="appointment.html" class="active">Appointment</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Your Appointment</h1>
+            <p>
+                Please complete the appointment request form below to book a consultation with one of our certified and experienced healthcare specialists. Once your information is submitted, our team will review your request and confirm your appointment at the earliest available time, ensuring a seamless and hassle-free healthcare experience. Your health, comfort, and well-being remain our highest priority.
+            </p>
+        </div>
+        <div class="hero-image">
+            <img src="./images/appointment-banner.PNG"
+                 alt="Appointment Banner">
+        </div>
+    </section>
+<section class="appointment">
+    <h2 class="section-title">
+        Appointment Form
+    </h2>
+    <p class="section-description">
+        Please fill in all the required details.
+    </p>
+    <form id="appointmentForm">
+        <div class="form-grid">
+            <div>
+                <label>Patient Name</label>
+                <input type="text" id="patientName">
+                <small id="nameError" class="error"></small>
+            </div>
+            <div>
+                <label>Age</label>
+                <input type="number" id="age">
+                <small id="ageError" class="error"></small>
+            </div>
+            <div>
+                <label>Gender</label>
+                <select id="gender">
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+                <small id="genderError" class="error"></small>
+            </div>
+            <div>
+                <label>Phone Number</label>
+                <input type="tel" id="phone"placeholder="9876543210">
+                <small id="phoneError" class="error"></small>
+            </div>
+            <div>
+                <label>Email</label>
+                <input type="email" id="email" placeholder="example@email.com">
+                <small id="emailError" class="error"></small>
+            </div>
+            <div>
+                <label>Doctor</label>
+                <select id="Doctor">
+                    <option value="">Choose Doctors</option>
+                    <option>Dr.Zara - cardiologist</option>
+                    <option>Dr.John Smith - Dentist</option>
+                    <option>Dr.Emily Brown - Neurologist</option>
+                    <option>Dr.Michael Brown - Orthopedic</option>
+                    <option>Dr.Priya Sharma - Pediatrician</option>
+                    <option>Dr.Michael Lee - Cardiologist</option>
+                    </select>
+                    <small id="doctorError" class="error"></small>
+            </div>
+            <div>
+                <label>Appointment Date</label>
+                <input type="date" id="appointmentDate">
+                <small id="dateError" class="error"></small>
+            </div>
+            <div>
+                <label>Time Slot</label>
+                <select id="timeSlot">
+                    <option value="">Select Time</option>
+                    <option>09:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>02:00 PM</option>
+                    <option>03:00 PM</option>
+                    <option>04:00 PM</option>
+                </select>
+                <small id="timeError" class="error"></small>
+            </div>
+        </div>
+        <label>Symptoms</label>
+        <textarea
+            id="symptoms"
+            rows="5"
+            placeholder="Describe your symptoms"></textarea>
+            <small id="symptomError" class="error"></small>
+        <button
+            type="submit"
+            class="btn">
+            Book Now
+        </button>
+    </form>
+</section>
+<section class="appointment-summary">
+    <h2 class="section-title">
+        Appointment Summary
+    </h2>
+    <div id="summaryCard">
+        <p>
+            No appointment booked yet.
+        </p>
+    </div>
+</section>
+<div
+    id="notification"
+    class="notification">
+    <i class="fa-solid fa-circle-check"></i>
+    <div>
+        <h3>
+            Appointment Booked Successfully
+        </h3>
+        <p>
+            Thank you for choosing HealthCare+.<br>
+            Our team looks forward to Providing you with Excelent medical Care.
+        </p>
+    </div>
+</div>
+<footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h2>HealthCare+</h2>
+            <p>
+                Professional healthcare with experienced doctors.
+            </p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>+91 9876543210</p>
+            <p>info@healthcareplus.com</p>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="main.js"></script>
+<script src="appointment.js"></script>
+</body>
+</html>
